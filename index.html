@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>World Explorer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light landing">
+
+<nav class="navbar">
+  <div class="logo">🌍 WorldExplorer</div>
+  <button onclick="toggleTheme()" class="theme-btn">🌙 / ☀️</button>
+</nav>
+
+<section class="hero-section">
+  <div class="hero-content">
+    <h1>Discover countries<br>around the world</h1>
+    <p>
+      WorldExplorer helps you search countries by name or capital city,
+      explore basic details, and save your favorite countries for later.
+    </p>
+
+    <button class="primary-btn" onclick="goToResults()">
+      Explore Countries
+    </button>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+  </div>
+</section>
+
+<!-- ✅ LANDING PAGE ONLY SCRIPT -->
+<script>
+  function goToResults() {
+    window.location.href = "results.html";
+  }
+</script>
+
+<!-- COMMON JS -->
+<script src="app.js"></script>
+
+</body>
+</html>
